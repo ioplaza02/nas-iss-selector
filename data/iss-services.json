@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:53:30.498Z",
+  "updatedAt": "2026-12-01T08:29:04.005Z",
   "products": [
     {
       "model": "HDL-AA1W",
@@ -163900,6 +163900,26 @@
           "serviceEnd": null,
           "family": "NHI",
           "method": "onsite_sameday",
+          "hddReturnRequired": false,
+          "isExtension": false,
+          "isOption": false
+        }
+      ]
+    },
+    {
+      "model": "APX2-MEDICAL/QCE",
+      "services": [
+        {
+          "code": "ISS-MED-SO5",
+          "name": "デリバリィ保守(HDD返却不要)",
+          "years": 5,
+          "months": 0,
+          "priceExclTax": null,
+          "url": "https://www.iodata.jp/support/service/iss/maintenance/other/index.htm?deribary#appliance",
+          "serviceStart": null,
+          "serviceEnd": null,
+          "family": "MED",
+          "method": "delivery",
           "hddReturnRequired": false,
           "isExtension": false,
           "isOption": false
